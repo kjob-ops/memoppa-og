@@ -1,0 +1,4 @@
+# Cloudflare Worker「memoppa-og」（2026-12-06 時点で公開中のコード）
+name = "memoppa-og"
+main = "worker.js"
+compatibility_date = "2026-07-23"
